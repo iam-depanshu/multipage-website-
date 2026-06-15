@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Deepak Tanwar | Cybersecurity Specialist</title>
+  <meta name="description" content="Reach out to Deepak Tanwar for security assessments, audits, compliance advisory, or vulnerability disclosures. Secure contact options available." />
+  <link rel="stylesheet" href="common.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER & NAVIGATION ===== -->
+  <header class="site-header" id="header">
+    <div class="logo">
+      <span class="logo-shield">🛡️</span> ROOT // SECURE
+    </div>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <!-- ===== MAIN CONTACT SECTION ===== -->
+  <main class="container section">
+    <div class="section-header">
+      <span class="badge-tag">✉️ Encrypted Channels</span>
+      <h1 class="section-title">Initiate a Secure <span class="gradient-text">Connection</span></h1>
+      <p class="section-subtitle">Need a penetration test or security advice? Get in touch using this secure dashboard.</p>
+    </div>
+
+    <div class="contact-layout">
+      <!-- Sidebar Contact Info -->
+      <div class="contact-sidebar-info">
+        <div class="contact-info-panel">
+          <h3 style="margin-bottom:1rem; border-bottom:1px solid var(--border-dark); padding-bottom:0.5rem;">Secure Handshake</h3>
+          
+          <div class="secure-contact-item">
+            <div class="secure-icon">📧</div>
+            <div>
+              <div class="secure-label">Secure Mail</div>
+              <div class="secure-value">deepak.company@gmail.com</div>
+            </div>
+          </div>
+
+          <div class="secure-contact-item">
+            <div class="secure-icon">📞</div>
+            <div>
+              <div class="secure-label">Encrypted Hotline</div>
+              <div class="secure-value">+91 98765 43210</div>
+            </div>
+          </div>
+
+          <div class="secure-contact-item">
+            <div class="secure-icon">📍</div>
+            <div>
+              <div class="secure-label">HQ Location</div>
+              <div class="secure-value">Indore, Madhya Pradesh, India</div>
+            </div>
+          </div>
+
+          <div class="secure-contact-item">
+            <div class="secure-icon">🔑</div>
+            <div>
+              <div class="secure-label">Public Key Fingerprint</div>
+              <div class="secure-value" style="font-family:var(--font-mono); font-size:0.75rem; word-break:break-all;">
+                D94E 5A8B 72F1 C01A F67E 90B2 43A5 E7B1 8E6D C914
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Live status box -->
+        <div style="background:rgba(57, 255, 20, 0.03); border:1px solid rgba(57, 255, 20, 0.2); border-radius:8px; padding:1.5rem; text-align:center; font-family:var(--font-mono); font-size:0.85rem;">
+          <span style="color:var(--accent-green);">● LINK ESTABLISHED</span><br/>
+          <span style="color:var(--text-muted);">Secure SSL/TLS Tunnel Active</span>
+        </div>
+      </div>
+
+      <!-- Secure Contact Form -->
+      <div>
+        <form class="contact-form" id="contact-form" onsubmit="handleSecureSubmit(event)">
+          <div class="form-group">
+            <label class="form-label" for="name">Your Name / Agent Identifier *</label>
+            <input type="text" id="name" class="form-control" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Return Email Address *</label>
+            <input type="email" id="email" class="form-control" placeholder="agent@company.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="org">Organization</label>
+            <input type="text" id="org" class="form-control" placeholder="SecureCorp Inc." />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="type">Inquiry Classification</label>
+            <select id="type" class="form-control" style="background:#030408; color:var(--text-primary);">
+              <option value="audit">Security Audit & Pen-Test Request</option>
+              <option value="incident">Incident Response Emergency</option>
+              <option value="disclosure">Vulnerability Disclosure</option>
+              <option value="general">General Advisory Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Transmission Details *</label>
+            <textarea id="message" class="form-control" placeholder="Provide scope details, target count, domains, or secure vulnerability reports here..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn-primary" id="submit-btn" style="width:100%; justify-content:center;">
+            Transmit Message (AES-256) ⚡
+          </button>
+        </form>
+        
+        <!-- Form success screen -->
+        <div id="form-success" style="display:none; background:var(--bg-card); border:1px solid var(--accent-green); border-radius:8px; padding:4rem 2rem; text-align:center; box-shadow:0 10px 40px rgba(57, 255, 20, 0.08);">
+          <div style="font-size:3rem; margin-bottom:1.5rem; text-shadow:0 0 10px var(--accent-green);">✓</div>
+          <h2 style="color:var(--accent-green); font-weight:800; margin-bottom:0.75rem;">Transmission Successful</h2>
+          <p style="color:var(--text-secondary); max-width:400px; margin:0 auto 2rem;">
+            Your secure message has been encrypted and transmitted. Deepak Tanwar will establish connection on the specified return address within 24 hours.
+          </p>
+          <button class="btn-secondary" onclick="resetSecureForm()">New Connection</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-logo">ROOT // SECURE</div>
+      <div class="footer-copy">© 2026 Deepak Tanwar. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
